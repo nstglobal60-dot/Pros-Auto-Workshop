@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ProblemSolve Hub</title>
+  <link rel="stylesheet" href="./script.json">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header>
+  <h1>ProblemSolve Hub</h1>
+  <p>Turning Real-World Problems Into Smart Solutions</p>
+</header>
+
+<nav>
+  <a href="#problems">Problems</a>
+  <a href="#submit">Submit</a>
+  <a href="#how">How It Works</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+  <h2>Have a Problem? We Solve It.</h2>
+  <p>From business, tech, education to daily life challenges.</p>
+  <button onclick="scrollToForm()">Submit Your Problem</button>
+</section>
+
+<section id="problems" class="section">
+  <h2>Common Problems & Solutions</h2>
+
+  <div class="card">
+    <h3>Business Growth Issues</h3>
+    <p>Solution: Digital marketing strategy, automation, branding.</p>
+  </div>
+
+  <div class="card">
+    <h3>Website Not Generating Income</h3>
+    <p>Solution: SEO optimization, monetization models, UI redesign.</p>
+  </div>
+
+  <div class="card">
+    <h3>Poor Time Management</h3>
+    <p>Solution: Productivity systems, digital planners.</p>
+  </div>
+</section>
+
+<section id="submit" class="section">
+  <h2>Submit Your Problem</h2>
+
+  <form id="problemForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <textarea id="problem" placeholder="Describe your problem..." required></textarea>
+    <button type="submit">Send Problem</button>
+  </form>
+
+  <p id="message"></p>
+</section>
+
+<section id="how" class="section">
+  <h2>How It Works</h2>
+  <ol>
+    <li>You submit your problem</li>
+    <li>We analyze and design a solution</li>
+    <li>You receive expert guidance</li>
+    <li>Problem solved 🚀</li>
+  </ol>
+</section>
+
+<section id="contact" class="section">
+  <h2>Contact Us</h2>
+  <p>Email: support@problemsolvehub.com</p>
+  <p>Phone: +234 814 618 0433</p>
+</section>
+
+<footer>
+  <p>© 2025 ProblemSolve Hub. All Rights Reserved.</p>
+</footer>
+
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("service-worker.js")
+    .then(() => console.log("Service Worker Registered"));
+}
+</script>
+
+<script src="./script.js"></script>
+</body>
+</html>
